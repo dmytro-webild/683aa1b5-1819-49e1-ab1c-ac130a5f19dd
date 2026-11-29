@@ -165,10 +165,10 @@ export default function HomePage() {
           description="Clear engagement terms tailored to your portfolio size and strategic requirements."
           items={[
             {
-              name: "Foundations",
+              name: "Starter Package",
               description: "For individuals establishing structured wealth plans and cash flow balance.",
-              price: "$2,500",
-              period: "initial fee",
+              price: "$49",
+              period: "/month",
               features: [
                 "Personalized wealth plan",
                 "Annual portfolio review",
@@ -187,7 +187,7 @@ export default function HomePage() {
               highlighted: true,
               includesPrevious: true,
               features: [
-                "Everything in Foundations",
+                "Everything in Starter Package",
                 "Active portfolio management",
                 "Quarterly strategy reviews",
                 "Comprehensive risk audit"
