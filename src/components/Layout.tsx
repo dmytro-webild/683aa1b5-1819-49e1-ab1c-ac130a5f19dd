@@ -79,11 +79,11 @@ export default function Layout() {
               title: "Office",
               links: [
                 {
-                  text: "100 Federal Street, Boston, MA 02110",
+                  text: "2021 E Jackson St",
                   href: "#contact-dark-form-card"
                 },
                 {
-                  text: "Mon-Fri: 8:30am - 5:00pm EST",
+                  text: "Mon Fri: 8:30am - 5:00pm EST",
                   href: "#contact-dark-form-card"
                 },
                 {
@@ -96,7 +96,7 @@ export default function Layout() {
               title: "Contact",
               links: [
                 {
-                  text: "hello@wagnerfinancial.com",
+                  text: "wagnerfinancialconsulting@gmail.com",
                   href: "mailto:hello@wagnerfinancial.com"
                 },
                 {
