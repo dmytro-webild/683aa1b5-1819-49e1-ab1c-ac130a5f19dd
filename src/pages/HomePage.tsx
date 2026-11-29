@@ -239,7 +239,7 @@ export default function HomePage() {
             },
             {
               title: "How do you charge for advisory services?",
-              description: "We use transparent fee structures starting at $2,500, including fixed consulting retainers and portfolio management based on assets under management."
+              description: "We use transparent fee structures starting at $30 including fixed consulting retainers and portfolio management based on assets under management."
             },
             {
               title: "Can we consult remotely or in person?",
