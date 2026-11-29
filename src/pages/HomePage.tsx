@@ -235,7 +235,7 @@ export default function HomePage() {
           items={[
             {
               title: "What is your investment philosophy?",
-              description: "We focus on a disciplined, research-driven approach designed to manage risk and deliver sustainable returns aligned with your long-term objectives."
+              description: "We focus on a disciplined, research driven approach designed to manage risk and deliver sustainable returns aligned with your long term objectives."
             },
             {
               title: "How do you charge for advisory services?",
