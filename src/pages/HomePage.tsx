@@ -3,7 +3,6 @@ import AboutStatementIconRow from "@/components/sections/about/AboutStatementIco
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
 import PricingTrayPlans from "@/components/sections/pricing/PricingTrayPlans";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
-import TestimonialSpotlightCarousel from "@/components/sections/testimonial/TestimonialSpotlightCarousel";
 import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCard";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
 import LoaderChipFill from "@/components/loaders/LoaderChipFill";
@@ -265,69 +264,6 @@ export default function HomePage() {
             imageSrc: "https://img.b2bpic.net/free-photo/empowered-business-woman-office_23-2149279615.jpg",
             imageAlt: "Empowered business woman at the office"
           }}
-        />
-      </div>
-
-      <div id="customers" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="customers">
-        <TestimonialSpotlightCarousel
-          tag="Client Reviews"
-          title="What our clients say"
-          items={[
-            {
-              company: "Tech Logistics",
-              quote: "Wagner Financial brought clarity to our business succession and personal wealth strategy with detailed financial guidance.",
-              name: "Rachel Kelly",
-              role: "Founder, Tech Logistics",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-woman-sitting-outside-office-using-laptop_23-2147972805.jpg",
-              imageAlt: "Portrait of a young woman sitting outside the office using laptop",
-              stats: [
-                {
-                  label: "Client retention",
-                  value: "98%"
-                },
-                {
-                  label: "Assets advised",
-                  value: "$2B+"
-                }
-              ]
-            },
-            {
-              company: "Apex Capital",
-              quote: "Direct communication, disciplined investment strategy, and complete fee transparency make Wagner Financial our trusted advisor.",
-              name: "Caleb Barnes",
-              role: "Managing Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/lifestyle-portrait-businessman_23-2148139835.jpg",
-              imageAlt: "Lifestyle portrait of businessman",
-              stats: [
-                {
-                  label: "Practice experience",
-                  value: "15+ Years"
-                },
-                {
-                  label: "Growth target",
-                  value: "12%"
-                }
-              ]
-            },
-            {
-              company: "Coleman Holdings",
-              quote: "Their disciplined risk planning protected our corporate capital during turbulent market cycles while growing our assets.",
-              name: "Leah Coleman",
-              role: "Retired Partner",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-mature-business-woamn-sitting-her-workplace_171337-5902.jpg",
-              imageAlt: "Smiling mature business woamn sitting at her workplace",
-              stats: [
-                {
-                  label: "Client retention",
-                  value: "98%"
-                },
-                {
-                  label: "Assets managed",
-                  value: "$2B+"
-                }
-              ]
-            }
-          ]}
         />
       </div>
 
