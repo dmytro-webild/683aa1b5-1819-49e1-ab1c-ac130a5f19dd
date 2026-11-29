@@ -190,7 +190,7 @@ export default function HomePage() {
                 "Everything in Starter Package",
                 "Monthly financial reports",
                 "Priority communication ",
-                "Comprehensive risk audit"
+                "Comprehensive risk advisory"
               ],
               cta: {
                 text: "Select tier",
