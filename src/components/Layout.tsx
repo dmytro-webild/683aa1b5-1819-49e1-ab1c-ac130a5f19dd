@@ -22,10 +22,6 @@ export default function Layout() {
               href: "#pricing"
             },
             {
-              name: "Client Reviews",
-              href: "#customers"
-            },
-            {
               name: "FAQ",
               href: "#faq-tray-accordion-1"
             }
@@ -69,10 +65,6 @@ export default function Layout() {
             {
               title: "Advisory",
               links: [
-                {
-                  text: "Client Reviews",
-                  href: "#customers"
-                },
                 {
                   text: "FAQ",
                   href: "#faq-tray-accordion-1"
