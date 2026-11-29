@@ -35,7 +35,7 @@ export default function HomePage() {
           kpis={[
             {
               label: "Assets advised",
-              value: "$2B+",
+              value: "$100k+",
               delta: "+12%",
               trend: [
                 1.2,
@@ -53,7 +53,7 @@ export default function HomePage() {
             },
             {
               label: "Years in practice",
-              value: "15+",
+              value: "2+",
               trend: [
                 5,
                 7,
@@ -167,11 +167,11 @@ export default function HomePage() {
             {
               name: "Starter Package",
               description: "For individuals establishing structured wealth plans and cash flow balance.",
-              price: "$49",
+              price: "$33",
               period: "/month",
               features: [
                 "Personalized wealth plan",
-                "Annual portfolio review",
+                "Monthly meeting",
                 "Budget structure"
               ],
               cta: {
@@ -180,10 +180,10 @@ export default function HomePage() {
               }
             },
             {
-              name: "Advanced",
+              name: "Advanced Financial Membership",
               description: "For active investors seeking ongoing portfolio direction and quarterly audits.",
-              price: "$5,000",
-              period: "initial fee",
+              price: "$99",
+              period: "/month",
               highlighted: true,
               includesPrevious: true,
               features: [
