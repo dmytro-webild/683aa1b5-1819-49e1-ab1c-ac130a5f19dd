@@ -188,7 +188,7 @@ export default function HomePage() {
               includesPrevious: true,
               features: [
                 "Everything in Starter Package",
-                "Active portfolio management",
+                "Monthly financial reports",
                 "Quarterly strategy reviews",
                 "Comprehensive risk audit"
               ],
