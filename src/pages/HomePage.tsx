@@ -167,7 +167,7 @@ export default function HomePage() {
             {
               name: "Starter Package",
               description: "For individuals establishing structured wealth plans and cash flow balance.",
-              price: "$33",
+              price: "$30",
               period: "/month",
               features: [
                 "Personalized wealth plan",
@@ -182,7 +182,7 @@ export default function HomePage() {
             {
               name: "Advanced Financial Membership",
               description: "For active investors seeking ongoing portfolio direction and quarterly audits.",
-              price: "$99",
+              price: "$60",
               period: "/month",
               highlighted: true,
               includesPrevious: true,
@@ -198,15 +198,15 @@ export default function HomePage() {
               }
             },
             {
-              name: "Executive",
+              name: "Small Business Membership",
               description: "For high-net-worth clients requiring comprehensive wealth strategy.",
-              price: "$10,000",
-              period: "annual retainer",
+              price: "$90",
+              period: "/Monthly",
               includesPrevious: true,
               features: [
                 "Everything in Advanced",
                 "Full wealth strategy planning",
-                "Tax strategy coordination",
+                "Income and expense reports",
                 "Direct advisor access"
               ],
               cta: {
