@@ -243,7 +243,7 @@ export default function HomePage() {
             },
             {
               title: "Can we consult remotely or in person?",
-              description: "Yes, we hold secure virtual consultations for clients across the country as well as in-person meetings at our Boston office."
+              description: "Yes, we hold secure virtual consultations for clients across the country as well as in person meetings."
             },
             {
               title: "What is the initial onboarding process?",
