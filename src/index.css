@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #35363b;
-  --primary-cta-text: #ffffff;
-  --secondary-cta: #ffffff;
-  --secondary-cta-text: #242426;
-  --background-accent: #d9ff5c;
+  --primary-cta: #f0efe9;
+  --primary-cta-text: #161613;
+  --secondary-cta: #20201b;
+  --secondary-cta-text: #f0efe9;
+  --background-accent: #ffd84d;
 
-  --background: #ebeff5;
-  --foreground: #242426;
-  --card: #ffffff;
+  --background: #161613;
+  --foreground: #f0efe9;
+  --card: #20201b;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,15 +25,15 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #f5f7fa;
-  --muted-foreground: #5b5b5d;
+  --muted: #1b1b17;
+  --muted-foreground: #aaa99f;
   --accent: var(--background-accent);
-  --accent-foreground: #242426;
-  --deep: #35363b;
+  --accent-foreground: #252420;
+  --deep: #2c2c25;
   --deep-foreground: #ffffff;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #d8dde5;
+  --border: #2f2e27;
   --input: #d8dde5;
   --ring: var(--primary-cta);
 
@@ -324,12 +324,12 @@
 
   [data-tone="deep"] {
     --foreground: var(--deep-foreground);
-    --muted-foreground: #5b5b5d;
+    --muted-foreground: #aaa99f;
   }
 
   [data-tone="deep"] :is(.bg-card, .kit-card) {
     --foreground: var(--card-foreground);
-    --muted-foreground: #5b5b5d;
+    --muted-foreground: #aaa99f;
   }
 
   [data-tone="deep"] .btn-primary {
