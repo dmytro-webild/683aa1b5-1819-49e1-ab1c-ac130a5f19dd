@@ -189,7 +189,7 @@ export default function HomePage() {
               features: [
                 "Everything in Starter Package",
                 "Monthly financial reports",
-                "Quarterly strategy reviews",
+                "Priority communication ",
                 "Comprehensive risk audit"
               ],
               cta: {
