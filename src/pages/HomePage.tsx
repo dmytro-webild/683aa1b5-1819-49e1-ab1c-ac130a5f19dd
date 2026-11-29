@@ -257,7 +257,7 @@ export default function HomePage() {
           help={{
             label: "Direct Support",
             title: "Have additional questions?",
-            description: "Speak directly with our advisory team in Boston to discuss your strategy.",
+            description: "Speak directly with our advisory team in Harlingen to discuss your strategy.",
             cta: {
               text: "Schedule consultation",
               href: "#contact-dark-form-card"
