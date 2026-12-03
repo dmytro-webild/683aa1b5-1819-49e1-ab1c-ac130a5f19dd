@@ -200,7 +200,7 @@ export default function HomePage() {
               name: "Small Business Membership",
               description: "For high-net-worth clients requiring comprehensive wealth strategy.",
               price: "$90",
-              period: "/Monthly",
+              period: "/month",
               includesPrevious: true,
               features: [
                 "Everything in Advanced",
