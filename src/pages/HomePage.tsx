@@ -216,8 +216,8 @@ export default function HomePage() {
           ]}
           enterprise={{
             label: "Institutional",
-            title: "Managing family offices or corporate capital?",
-            description: "Bespoke fiduciary advisory and customized consulting engagements for complex portfolios.",
+            title: "Managing family finances?",
+            description: "Advisory and customized consulting engagements for ANY portfolios.",
             cta: {
               text: "Schedule consultation",
               href: "#contact-dark-form-card"
