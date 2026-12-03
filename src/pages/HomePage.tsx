@@ -28,7 +28,7 @@ export default function HomePage() {
             text: "Start planning",
             href: "#contact-dark-form-card"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/top-view-desk-with-notebook-coffee_23-2148397906.jpg"
+          imageSrc="https://images.pexels.com/photos/38375328/pexels-photo-38375328.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=38375328"
           imageAlt="desk with laptop and financial charts"
           introDelay={1.2}
           kpis={[
