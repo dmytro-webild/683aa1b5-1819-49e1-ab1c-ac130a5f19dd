@@ -119,7 +119,7 @@ export default function HomePage() {
             {
               title: "Asset management",
               description: "Active portfolio oversight aligned with your investment goals.",
-              imageSrc: "https://img.b2bpic.net/free-photo/eyeglasses-diary-laptop-pen-coffee-cup-budget-plan-office-desk_23-2148178562.jpg",
+              imageSrc: "https://images.pexels.com/photos/7693721/pexels-photo-7693721.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7693721",
               imageAlt: "Eyeglasses on diary,laptop,pen,coffee cup and budget plan on office desk"
             },
             {
@@ -143,7 +143,7 @@ export default function HomePage() {
             {
               title: "Retirement & estate",
               description: "Structuring wealth for long-term preservation and smooth transfer.",
-              imageSrc: "https://img.b2bpic.net/free-photo/elegant-desk-composition-view_23-2148975802.jpg",
+              imageSrc: "https://images.pexels.com/photos/7693743/pexels-photo-7693743.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7693743",
               imageAlt: "Elegant desk composition above view"
             },
             {
