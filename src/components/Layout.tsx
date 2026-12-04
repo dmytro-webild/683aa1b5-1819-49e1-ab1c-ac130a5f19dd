@@ -79,7 +79,7 @@ export default function Layout() {
               title: "Office",
               links: [
                 {
-                  text: "160 W 21st St",
+                  text: "160 W 21st St, 78712",
                   href: "#contact-dark-form-card"
                 },
                 {
