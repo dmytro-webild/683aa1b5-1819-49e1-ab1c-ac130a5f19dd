@@ -79,7 +79,7 @@ export default function HomePage() {
             {
               icon: "trending-up",
               title: "Tailored Growth",
-              description: "Custom investment strategies designed to target sustainable long-term asset growth."
+              description: "Custom investment strategies designed to target sustainable long term asset growth."
             },
             {
               icon: "landmark",
@@ -95,13 +95,13 @@ export default function HomePage() {
           className="bg-transparent"
           tag="Services"
           title="How we manage your portfolio"
-          description="Disciplined oversight designed for long-term growth and protection."
+          description="Disciplined oversight designed for long term growth and protection."
           backgroundImageSrc="https://img.b2bpic.net/free-photo/business-files-desk-notebook-showing-forex-trading-indexes-prices_482257-84924.jpg"
           items={[
             {
               tag: "Strategy",
               title: "Strategic planning",
-              description: "Long-term financial roadmaps tailored to your trajectory.",
+              description: "Long term financial roadmaps tailored to your trajectory.",
               tags: [
                 "Equities",
                 "Bonds",
@@ -142,13 +142,13 @@ export default function HomePage() {
             },
             {
               title: "Retirement & estate",
-              description: "Structuring wealth for long-term preservation and smooth transfer.",
+              description: "Structuring wealth for long term preservation and smooth transfer.",
               imageSrc: "https://images.pexels.com/photos/7693743/pexels-photo-7693743.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7693743",
               imageAlt: "Elegant desk composition above view"
             },
             {
               title: "Client retention",
-              description: "Long-term trust built over decades of partnership.",
+              description: "Long term trust built over decades of partnership.",
               value: "98%",
               valueLabel: "client retention rate"
             }
@@ -198,7 +198,7 @@ export default function HomePage() {
             },
             {
               name: "Small Business Membership",
-              description: "For high-net-worth clients requiring comprehensive wealth strategy.",
+              description: "For high net worth clients requiring comprehensive wealth strategy.",
               price: "$90",
               period: "/month",
               includesPrevious: true,
