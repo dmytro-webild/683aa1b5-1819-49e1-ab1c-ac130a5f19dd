@@ -261,7 +261,7 @@ export default function HomePage() {
               text: "Schedule consultation",
               href: "#contact-dark-form-card"
             },
-            imageSrc: "https://images.pexels.com/photos/8133993/pexels-photo-8133993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=8133993",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3MnYkouQiESYbE2sY6ihkOU3IOM/uploaded-1796696673133-jnwx2438.jpg",
             imageAlt: "Empowered business woman at the office"
           }}
         />
