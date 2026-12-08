@@ -256,7 +256,7 @@ export default function HomePage() {
           help={{
             label: "Direct Support",
             title: "Have additional questions?",
-            description: "Speak directly with our advisory team in the RGV to discuss your strategy.",
+            description: "Speak directly with our CFO Hunter Welsh in the RGV to discuss your strategy. weslhhunter23@gmail.com ",
             cta: {
               text: "Schedule consultation",
               href: "#contact-dark-form-card"
